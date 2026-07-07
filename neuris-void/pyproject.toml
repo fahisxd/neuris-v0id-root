@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuris-void"
+version = "0.1.0"
+description = "Terminal payload classifier for web attack strings."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+neuris = "neuris.cli:main"
+
+[tool.setuptools]
+packages = ["neuris"]
